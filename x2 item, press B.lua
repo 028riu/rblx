@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/hoang-028riu/script-mod2/refs/heads/main/x2%20item%2C%20press%20B

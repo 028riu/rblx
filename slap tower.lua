@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Valak542/SlapTower/refs/heads/main/SlapTowerV1.lua"))() 

@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/hoang-028riu/script-mod2/refs/heads/main/ghim%20hitbox

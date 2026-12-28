@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/hoang-028riu/script-mod2/refs/heads/main/auto%20%C4%91%C3%A2m
